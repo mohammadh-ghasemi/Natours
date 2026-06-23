@@ -1,0 +1,16 @@
+meta {
+  name: Get user
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{URL}}api/v1/users/67d5e2e3525a4d1f6808d691
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

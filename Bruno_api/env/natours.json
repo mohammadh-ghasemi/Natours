@@ -1,0 +1,17 @@
+{
+  "name": "natours",
+  "variables": [
+    {
+      "name": "URL",
+      "value": "http://127.0.0.1:3000/",
+      "type": "text",
+      "enabled": true,
+      "secret": false
+    }
+  ],
+  "info": {
+    "type": "bruno-environment",
+    "exportedAt": "2026-02-04T16:35:47.045Z",
+    "exportedUsing": "Bruno/v3.0.2"
+  }
+}

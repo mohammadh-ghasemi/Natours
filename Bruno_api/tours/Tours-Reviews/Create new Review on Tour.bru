@@ -1,0 +1,27 @@
+meta {
+  name: Create new Review on Tour
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{URL}}api/v1/tours/6a1354ab29d15e3830a5231f/reviews
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{jwt}}
+}
+
+body:json {
+  {
+    "review": "so god!!!",
+    "rating": 1
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

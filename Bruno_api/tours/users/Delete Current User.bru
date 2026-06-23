@@ -1,0 +1,20 @@
+meta {
+  name: Delete Current User
+  type: http
+  seq: 7
+}
+
+delete {
+  url: {{URL}}api/v1/users/deleteMe
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{jwt}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

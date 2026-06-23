@@ -1,0 +1,27 @@
+meta {
+  name: Update Tour
+  type: http
+  seq: 5
+}
+
+patch {
+  url: {{URL}}api/v1/tours/6a2355c3bc71b5d5c9581dda
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{jwt}}
+}
+
+body:multipart-form {
+  imageCover: @file(C:\Users\user\Pictures\Background\dc-comics-batman-bats-dark-red-desktop-wallpaper.jpg)
+  images: @file(C:\Users\user\Pictures\Background\batman-gotham-orange-sunset-rooftop-desktop-wallpaper-4K.jpg)
+  images: @file(C:\Users\user\Pictures\Background\batman-gotham-rainy-night-desktop-wallpaper-4k.jpg)
+  images: @file(C:\Users\user\Pictures\Background\batman-gotham-rooftop-lightning-desktop-wallpaper-4k.jpg)
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

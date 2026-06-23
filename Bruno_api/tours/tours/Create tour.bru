@@ -1,0 +1,33 @@
+meta {
+  name: Create tour
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{URL}}api/v1/tours
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{jwt}}
+}
+
+body:json {
+  {
+      "name": "New Test tour",
+      "duration": 4,
+      "maxGroupSize": 10,
+      "difficulty": "difficult",
+      "ratingsAverage": 4.5,
+      "price": 997,
+      "imageCover": "tour-3-cover.jpg",
+      "summary":"test summary"
+    }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,26 @@
+meta {
+  name: Update Review
+  type: http
+  seq: 5
+}
+
+patch {
+  url: {{URL}}api/v1/reviews/6a136c067752e35e6462936d
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{jwt}}
+}
+
+body:json {
+  {
+    "rating": 4
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

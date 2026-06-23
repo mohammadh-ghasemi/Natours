@@ -1,0 +1,29 @@
+meta {
+  name: create new review
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{URL}}api/v1/reviews
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{jwt}}
+}
+
+body:json {
+  {
+    "review": "test review",
+    "rating": 4,
+    "tour": "6a12fae6d1f29552c87f7f0e",
+    "user":"67d6062f2c19024284f0527a"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

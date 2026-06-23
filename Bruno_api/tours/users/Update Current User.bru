@@ -1,0 +1,31 @@
+meta {
+  name: Update Current User
+  type: http
+  seq: 6
+}
+
+patch {
+  url: {{URL}}api/v1/users/updateMe
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{jwt}}
+}
+
+body:json {
+  {
+    "name": "ghasemi"
+  }
+}
+
+body:multipart-form {
+  name: Leo J. Gillespie
+  photo: @file(C:\Users\user\Pictures\1725700760766-894d.jpeg)
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

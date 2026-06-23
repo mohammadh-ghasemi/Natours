@@ -1,0 +1,20 @@
+meta {
+  name: delete tour
+  type: http
+  seq: 4
+}
+
+delete {
+  url: {{URL}}api/v1/tours/67cc8ed8a96c6e1544781e7a
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{jwt}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

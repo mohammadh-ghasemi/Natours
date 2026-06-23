@@ -1,0 +1,30 @@
+meta {
+  name: signup
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{URL}}api/v1/users/signup
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name":"merghez",
+    "email":"merghez@gmail.com",
+    "password":"test1234",
+    "passwordConfirm":"test1234"
+  
+  }
+}
+
+tests {
+  bru.setVar("jwt", res.body.token);
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

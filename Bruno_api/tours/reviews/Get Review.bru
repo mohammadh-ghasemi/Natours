@@ -1,0 +1,20 @@
+meta {
+  name: Get Review
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{URL}}api/v1/reviews/6a12fe2c18288a46c8ce1e62
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{jwt}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
